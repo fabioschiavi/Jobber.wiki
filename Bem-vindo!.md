@@ -1,6 +1,7 @@
 <div>
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR72a5rGtRuoF2r_KbmbOqeFf_h_4B-mCi_pA&usqp=CAU" alt="logo"/>
 </div>
+
 ## 💼 J O B B E R 💼
 
 Encontrar a solução para problemas específicos é uma tarefa complicada. A Jobber tem por objetivo unir as duas pontas dessa corda: os que necessitam de um serviço bem feito e aqueles que estão disponíveis para fazê-lo.
