@@ -1,5 +1,5 @@
 <div>
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR72a5rGtRuoF2r_KbmbOqeFf_h_4B-mCi_pA&usqp=CAU" alt="logo"/>
+<img src="https://www.canva.com/design/DAFbb0avMQY/view" alt="logo"/>
 </div>
 
 ## 💼 J O B B E R 💼
