@@ -1,5 +1,5 @@
 <div style="allign:center;">
-<img src="https://uploaddeimagens.com.br/images/004/384/159/full/C%C3%B3pia_de_Jobber_%281%29.png?1678404999" alt="logo"/>
+<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/bannerJobberHomepage.png" alt="logo"/>
 </div>
 
 ## 💼 J O B B E R 💼
