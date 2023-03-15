@@ -2,7 +2,8 @@ A Jobber, como já introduzido antes, possui como intuito unir aquela pessoa que
 
 Para ilustrar isso foram criados alguns fluxogramas que possuem como finalidade não só definir os processos, como também trazer uma visão holística do nosso negócio
 
-
+<br>
+<br>
 
 
 **Fluxograma do Prestador de Serviço - Jobber** 👷:
