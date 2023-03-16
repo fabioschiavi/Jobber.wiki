@@ -1,5 +1,5 @@
 <div style="allign:center;">
-<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/bannerJobberHomepage.png" alt="logo"/>
+<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/banner1.png?raw=true" alt="logo"/>
 </div>
 
 ## 💼 J O B B E R 💼
