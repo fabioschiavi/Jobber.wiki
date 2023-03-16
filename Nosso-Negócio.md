@@ -1,6 +1,6 @@
 
 <div style="allign:center;">
-<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/Prestador-servico.png" alt="logo"/>
+<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/banner2.png?raw=true" alt="logo"/>
 </div>
 
 ##  A Jobber, como já introduzido antes, possui como intuito unir aquela pessoa que presta um serviço àquele que necessita de um serviço feito. Entretanto, de que forma essas pessoas interagem conosco?
