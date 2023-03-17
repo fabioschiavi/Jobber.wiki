@@ -16,7 +16,7 @@ Para ilustrar isso foram criados alguns fluxogramas que possuem como finalidade 
 # **Fluxograma do Prestador de Serviço - Plataforma** 👷:
 
 <div style="allign:center;">
-<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/Prestador%20-%20Servi%C3%A7os.png?raw=true" alt="logo"/>
+<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/Jobber%20-%20Servi%C3%A7os.png?raw=true" alt="logo"/>
 </div>
 
 <br><br><br>
