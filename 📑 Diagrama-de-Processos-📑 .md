@@ -13,18 +13,18 @@ Para ilustrar isso foram criados alguns fluxogramas que possuem como finalidade 
 
 ***
 
-# **Fluxograma do Prestador de Serviço - Jobber** 👷:
+# **Fluxograma do Prestador de Serviço - Plataforma** 👷:
 
 <div style="allign:center;">
-<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/Prestador-servico.png" alt="logo"/>
+<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/Prestador%20-%20Servi%C3%A7os.png?raw=true" alt="logo"/>
 </div>
 
 <br><br><br>
 
-# **Fluxograma do Cliente** 🧑‍🤝‍🧑:
+# **Fluxograma do Cliente - Plataforma** 🧑‍🤝‍🧑:
 
 <div style="allign:center;">
-<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/Cliente-servico.png" alt="logo"/>
+<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/Cliente%20-%20Servi%C3%A7os.png?raw=true" alt="logo"/>
 </div>
 
 <br><br><br>
@@ -32,7 +32,7 @@ Para ilustrar isso foram criados alguns fluxogramas que possuem como finalidade 
 # **Fluxograma de Processos de abertura de Chamado** 📋:
 
 <div style="allign:center;">
-<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/Solicitante-Servicos_internos_Ouvidoria.png" alt="logo"/>
+<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/Solicitante%20-%20Ouvidoria.png?raw=true" alt="logo"/>
 </div>
 
 <br><br><br>
