@@ -11,3 +11,10 @@ Encontrar a solução para problemas específicos é uma tarefa complicada. A Jo
 ## 🤔 COMO FUNCIONA
 
 Na plataforma, o **prestador de serviço** irá registrar suas informações importantes: nome, localização, tipo de serviço, precificação, modalidade de cobrança, descrição, entre outros. Dessa forma, por meio de geolocalização, um usuário **buscador de serviço** pode procurar o serviço ideal para sua demanda pelo preço que cabe no seu bolso.
+
+## 👔  NOSSO TIME
+Como todo bom negocio, contamos com um time de alto analise para a realização do projeto. A divisão das atividades normalmente é feita através de nossas soft Skills.
+
+
+
+
