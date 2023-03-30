@@ -16,7 +16,7 @@ Na plataforma, o **prestador de serviço** irá registrar suas informações imp
 Como todo bom negocio, contamos com um time de alto analise para a realização do projeto. A divisão das atividades normalmente é feita através de nossas soft Skills.
 
 <div style="allign:center;">
-<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/time%20de%20desenvolvimento.png?raw=true" alt="logo"/>
+<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/timeimg.png?raw=true" alt="logo"/>
 </div>
 
 
