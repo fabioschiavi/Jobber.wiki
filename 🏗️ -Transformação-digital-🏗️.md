@@ -1,19 +1,20 @@
 <div style="allign:center;">
-<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/banner1.png?raw=true" alt="logo"/>
+<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/banner3.png?raw=true" alt="logo"/>
 </div>
 
-## 💼 J O B B E R 💼
+## 📱 Um toque de Futuro 📱 
 
-Encontrar a solução para problemas específicos é uma tarefa complicada. A Jobber tem por objetivo unir as duas pontas dessa corda: os que necessitam de um serviço bem feito e aqueles que estão disponíveis para fazê-lo.
+### Nós da Jobber sempre nos preocupamos em seguir inovando junto com a rápida capacidade de modificação no mercado, fazendo com que as novas tecnologias andem ao nosso lado sempre, trazendo a melhor experiência, de maneira acessível.
 
-É com isso em mente que nós da Jobber resolvemos criar um meio de essas duas metades se unirem e cumprirem seus objetivos, independente de sua modalidade. A plataforma não será limitada a um tipo de serviço específico: com uma proposta generalizada e capaz de acolher os mais diversos tipos de trabalho, fica fácil encontrar exatamente o que precisa. Um serviço de jardinagem, uma limpeza de cômodo, uma aula de canto ou até mesmo uma ajuda nas compras. Com várias formas de pagar - e receber - não existe impossibilidades para um bom job na Jobber.
+<br> 
 
-## 🤔 COMO FUNCIONA
+### Como todo mercado, mudanças devem ser realizadas para o aperfeiçoamento da prestação de serviço, com isso em mente, a jobber realizou uma maneira mais intuitiva de se conectar entre os clientes e prestadores de serviço através de nossa plataforma online.
 
-Na plataforma, o **prestador de serviço** irá registrar suas informações importantes: nome, localização, tipo de serviço, precificação, modalidade de cobrança, descrição, entre outros. Dessa forma, por meio de geolocalização, um usuário **buscador de serviço** pode procurar o serviço ideal para sua demanda pelo preço que cabe no seu bolso.
+<br>
 
-## 👔  NOSSO TIME
-Como todo bom negocio, contamos com um time de alto analise para a realização do projeto. A divisão das atividades normalmente é feita através de nossas soft Skills.
+### Aqui está algumas imagens de exemplificação de nossos diagramas realizados na tabela anterior.
+
+## 📷 Imagens Ilustrativas 📷  
 
 <div style="allign:center;">
 <img src="https://github.com/fabioschiavi/Jobber/blob/main/images/timeimg.png?raw=true" alt="logo"/>
