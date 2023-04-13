@@ -19,5 +19,13 @@ Como todo bom negocio, contamos com um time de alto analise para a realização 
 <img src="https://github.com/fabioschiavi/Jobber/blob/main/images/timeimg.png?raw=true" alt="logo"/>
 </div>
 
+## 🌐   SITE  EXPLICATIVO
+
+<div>
+   <br> Caso sinta necessidade, contamos com uma coetânea de conteúdos em um só lugar que você pode ver clicando
+ <a href = "https://animeja.netlify.app">⚠️ AQUI ⚠️</a>
+</div>
+
+
 
 
