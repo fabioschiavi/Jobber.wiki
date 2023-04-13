@@ -13,7 +13,7 @@ Para ilustrar isso foram criados alguns fluxogramas que possuem como finalidade 
 
 ***
 
-# **Fluxograma do Prestador de Serviço - Plataforma** 👷:
+# **Fluxograma do Prestador de Serviço - Plataforma** (por Luiz Henrique)👷:
 
 <div style="allign:center;">
 <img src="https://github.com/fabioschiavi/Jobber/blob/main/images/Jobber%20-%20Servi%C3%A7os.png?raw=true" alt="logo"/>
@@ -21,7 +21,7 @@ Para ilustrar isso foram criados alguns fluxogramas que possuem como finalidade 
 
 <br><br><br>
 
-# **Fluxograma do Cliente - Plataforma** 🧑‍🤝‍🧑:
+# **Fluxograma do Cliente - Plataforma** (por Guilherme Reis)🧑‍🤝‍🧑:
 
 <div style="allign:center;">
 <img src="https://github.com/fabioschiavi/Jobber/blob/main/images/Cliente%20-%20Servi%C3%A7os.png?raw=true" alt="logo"/>
@@ -29,7 +29,7 @@ Para ilustrar isso foram criados alguns fluxogramas que possuem como finalidade 
 
 <br><br><br>
 
-# **Fluxograma de Processos de abertura de Chamado** 📋:
+# **Fluxograma de Processos de abertura de Chamado** (por Fabio Schiavi) 📋:
 
 <div style="allign:center;">
 <img src="https://github.com/fabioschiavi/Jobber/blob/main/images/Solicitante%20-%20Ouvidoria.png?raw=true" alt="logo"/>
