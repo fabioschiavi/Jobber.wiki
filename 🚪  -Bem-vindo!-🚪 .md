@@ -23,7 +23,7 @@ Como todo bom negocio, contamos com um time de alto analise para a realização 
 
 <div>
    <br> Caso sinta necessidade, contamos com uma coetânea de conteúdos em um só lugar que você pode ver clicando
- <a href = "https://www.canva.com/design/DAFes0_Jn6s/WMnUjwX6xKHwRHz721FGbg/view?website#2:centro-universit-rio-fei">⚠️ AQUI ⚠️</a>
+ <a href = "https://www.canva.com/design/DAFes0_Jn6s/WMnUjwX6xKHwRHz721FGbg/view?website#2:centro-universit-rio-fei" target="_blank">⚠️ AQUI ⚠️</a>
 </div>
 
 
