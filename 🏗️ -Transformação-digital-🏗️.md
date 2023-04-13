@@ -16,6 +16,10 @@
 
 ## 📷 Imagens Ilustrativas 📷  
 
+
+## Feito por Guilherme Reis🧑‍🤝‍🧑
+<br>
+
 <div style="allign:center;">
 <img src="https://github.com/fabioschiavi/Jobber/blob/main/images/transformacaoCliente1.png?raw=true" alt="logo"/>
 </div>
@@ -34,6 +38,10 @@
 
 <br>
 
+
+## Feito por Luiz Henrique👷
+<br>
+
 <div style="allign:center;">
 <img src="https://github.com/fabioschiavi/Jobber/blob/main/images/transformacaoJOBBER1.png?raw=true" alt="logo"/>
 </div>
@@ -44,6 +52,10 @@
 <img src="https://github.com/fabioschiavi/Jobber/blob/main/images/transformacaoJOBBER2.png?raw=true" alt="logo"/>
 </div>
 
+<br>
+
+
+## Feito por Fabio Schiavi 📋
 <br>
 
 <div style="allign:center;">
