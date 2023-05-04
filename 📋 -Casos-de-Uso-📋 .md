@@ -15,19 +15,12 @@ Para ilustrar isso foi desenvolvido nosso diagrama de casos de uso, ilustrando a
 
 # **Diagrama de casos de uso desenvolvido pelo grupo:
 
-Caso de Uso
---
-Identificador | UC005
-Atores | Principal: Gateway de Pagamento
-Sumário | Gerenciamento de pagamentos
-Complexidade | Média
-Pré-Condições | O sistema deve solicitar um gerenciamento de pagamento
-Pós-Condições | O gateway de pagamento deve armazenar esse valor e repassar para o prestador de serviço
-Ponto de Inclusão | Não há
-Ponto de Extensão | Não há
-
-
-
+### UC002 - Gateway de Pagamento
+| Gateway de Pagamento |Celebre |
+| ------------- | ------------- |
+||1 - Solicita verificação do pagamento|
+|2 - Verifica pagamento | |
+|3 - Confirma pagamento||
 
 <div style="allign:center;">
 <img src="https://github.com/fabioschiavi/Jobber/blob/main/images/DiagramaCasosDeUso.png?raw=true" alt="logo"/>
