@@ -15,6 +15,10 @@ Para ilustrar isso foi desenvolvido nosso diagrama de casos de uso, ilustrando a
 
 # **Diagrama de casos de uso desenvolvido pelo grupo:
 
+teste de tabela
+--
+tabela | batela
+
 
 
 <div style="allign:center;">
