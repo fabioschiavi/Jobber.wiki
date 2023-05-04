@@ -15,9 +15,17 @@ Para ilustrar isso foi desenvolvido nosso diagrama de casos de uso, ilustrando a
 
 # **Diagrama de casos de uso desenvolvido pelo grupo:
 
-teste de tabela
+Caso de Uso
 --
-tabela | batela
+Identificador | UC005
+Atores | Principal: Gateway de Pagamento
+Sumário | Gerenciamento de pagamentos
+Complexidade | Média
+Pré-Condições | O sistema deve solicitar um gerenciamento de pagamento
+Pós-Condições | O gateway de pagamento deve armazenar esse valor e repassar para o prestador de serviço
+Ponto de Inclusão | Não há
+Ponto de Extensão | Não há
+
 
 
 
