@@ -1,4 +1,4 @@
-### UC001 - Gateway de Pagamento
+### UC001 - Contrata Serviço
 | ATOR |SISTEMA |
 | ------------- | ------------- |
 |1 - Especifica suas preferências de serviço.| 2 - Dispõe os serviços com base nas preferências.
