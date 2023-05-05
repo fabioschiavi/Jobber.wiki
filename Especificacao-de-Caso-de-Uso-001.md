@@ -1,6 +1,7 @@
 ### UC001 - Gateway de Pagamento
-| Gateway de Pagamento |Celebre |
+| ATOR |SISTEMA |
 | ------------- | ------------- |
-||1 - Solicita verificação do pagamento|
-|2 - Verifica pagamento | |
-|3 - Confirma pagamento||
+|1 - Especifica suas preferências de serviço.| 2 - Dispõe os serviços com base nas preferências.
+|3 - Seleciona o serviço desejado. | 4 - Exibe detalhes do serviço como data local e valores. |
+|5 - Realiza pagamento| 6 - Notifica o contratado sobre a solicitação de serviço.|
+|| 7 - Notifica ator sobre o aceite do serviço.|
