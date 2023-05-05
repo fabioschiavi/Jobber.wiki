@@ -1,4 +1,15 @@
 ### UC001 - Contrata Serviço
+| | Caso de Uso |
+| ------------- | ------------- |
+| Identificador | UC001 |
+| Atores | Cliente |
+| Sumário | aaaa |
+| Complexidade | aaaa |
+| Pré-condição | aaaa |
+| Pós-condição | aaaa |
+| Ponto de inclusão | Não Há |
+| Ponto de extensão | Não Há |
+
 | ATOR |SISTEMA |
 | ------------- | ------------- |
 |1 - Especifica suas preferências de serviço.| 2 - Dispõe os serviços com base nas preferências.
