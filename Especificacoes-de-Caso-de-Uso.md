@@ -9,9 +9,14 @@
 
 ### UC003 - Confirma Contratação
 | | Caso de Uso |
-| | |
-| | |
-| | |
+| Identificador | UC003 |
+| Atores | Jobber |
+| Sumário | Confirmar o aceite do serviço proposto por parte do Jobber |
+| Complexidade | Baixa |
+| Pré-condição | Sistema deve demonstrar ao Jobber a oferta/proposta de trabalho |
+| Pós-condição | Serviço deve estar agendado, armazenado e marcando na agenda do Jobber |
+| Ponto de inclusão | Não Há |
+| Ponto de extensão | Não Há |
 
 | ATOR | SISTEMA |
 | -------------- | ----------- |
