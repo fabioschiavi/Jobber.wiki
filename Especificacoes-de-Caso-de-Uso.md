@@ -9,6 +9,7 @@
 
 ### UC003 - Confirma Contratação
 | | Caso de Uso |
+| ------------- | ------------- |
 | Identificador | UC003 |
 | Atores | Jobber |
 | Sumário | Confirmar o aceite do serviço proposto por parte do Jobber |
