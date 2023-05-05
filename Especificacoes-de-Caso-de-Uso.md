@@ -6,6 +6,21 @@
 |5 - Realiza pagamento| 6 - Notifica o contratado sobre a solicitação de serviço.|
 || 7 - Notifica ator sobre o aceite do serviço.|
 
+### UC002 - Realiza Reclamação
+| | Caso de Uso |
+| ------------- | ------------- |
+| Identificador | UC002 |
+| Atores | aaaa |
+| Sumário | aaaa |
+| Complexidade | aaaa |
+| Pré-condição | aaaa |
+| Pós-condição | aaaa |
+| Ponto de inclusão | Não Há |
+| Ponto de extensão | Não Há |
+
+| ATOR | SISTEMA |
+| -------------- | ----------- |
+| 1 -  |  |
 
 ### UC003 - Confirma Contratação
 | | Caso de Uso |
@@ -16,6 +31,23 @@
 | Complexidade | Baixa |
 | Pré-condição | Sistema deve demonstrar ao Jobber a oferta/proposta de trabalho |
 | Pós-condição | Serviço deve estar agendado, armazenado e marcando na agenda do Jobber |
+| Ponto de inclusão | Não Há |
+| Ponto de extensão | Não Há |
+
+| ATOR | SISTEMA |
+| -------------- | ----------- |
+| 1 -  |  |
+
+
+### UC004 - Gerencia Agenda
+| | Caso de Uso |
+| ------------- | ------------- |
+| Identificador | UC004 |
+| Atores | aaaa |
+| Sumário | aaaa |
+| Complexidade | aaaa |
+| Pré-condição | aaaa |
+| Pós-condição | aaaa |
 | Ponto de inclusão | Não Há |
 | Ponto de extensão | Não Há |
 
