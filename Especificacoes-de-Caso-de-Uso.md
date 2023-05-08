@@ -3,10 +3,10 @@
 | ------------- | ------------- |
 | Identificador | UC001 |
 | Atores | Cliente |
-| Sumário | aaaa |
-| Complexidade | aaaa |
-| Pré-condição | aaaa |
-| Pós-condição | aaaa |
+| Sumário | Cliente contrata um serviço por meio da utilização de filtros, efetuando um pagamento final. |
+| Complexidade | Média |
+| Pré-condição | Sistema deve ter serviços registrados na base. |
+| Pós-condição | Serviço agendado com sucesso. |
 | Ponto de inclusão | Não Há |
 | Ponto de extensão | Não Há |
 
@@ -21,17 +21,18 @@
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | UC002 |
-| Atores | aaaa |
-| Sumário | aaaa |
-| Complexidade | aaaa |
-| Pré-condição | aaaa |
-| Pós-condição | aaaa |
+| Atores | Cliente, Jobber |
+| Sumário | Tanto cliente quanto Jobber podem realizar/realizam uma abertura de reclamação com relação ao serviço associado. |
+| Complexidade | Baixa |
+| Pré-condição | Um serviço deve estar aberto ligando cliente e jobber em questão. |
+| Pós-condição | Reclamação deve ser atendida e medidas tomadas. |
 | Ponto de inclusão | Não Há |
 | Ponto de extensão | Não Há |
 
 | ATOR | SISTEMA |
 | -------------- | ----------- |
-| 1 -  |  |
+| 1 - Ator abre um chamado com relação a um serviço prestado | 2 - O sistema analisa o chamado e propõe uma resolução para o problema |
+| 3 - Ator analisa a proposta de resolução, concordando com os termos | 3 - Sistema toma as medidas cabíveis e fecha o chamado |
 
 ### UC003 - Confirma Contratação
 | | Caso de Uso |
@@ -54,14 +55,14 @@
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | UC004 |
-| Atores | aaaa |
-| Sumário | aaaa |
-| Complexidade | aaaa |
-| Pré-condição | aaaa |
-| Pós-condição | aaaa |
+| Atores | Jobber |
+| Sumário | Jobber pode alterar sua agenda mesmo que não tenha nenhum trabalho para aquela data |
+| Complexidade | Baixa |
+| Pré-condição | Agenda deve ter ter dias livres |
+| Pós-condição | Os dias livres escolhidos devem ser bloqueados |
 | Ponto de inclusão | Não Há |
 | Ponto de extensão | Não Há |
 
 | ATOR | SISTEMA |
 | -------------- | ----------- |
-| 1 -  |  |
+| 1 - Jobber |  |
