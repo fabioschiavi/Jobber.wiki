@@ -3,3 +3,7 @@
 <br>
 
 ### SUBSTANTIVOS :
+-JOBBER 
+-TRABALHO
+-CLIENTE
+-
