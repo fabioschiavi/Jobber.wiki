@@ -1,6 +1,6 @@
 ## Conceito do  Negócio
 <div style="allign:center;">
-<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/modeloD.png?raw=true" alt="dominio"/>
+<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/ModeloD.png?raw=true" alt="dominio"/>
 </div>
 <br>
 <br>
