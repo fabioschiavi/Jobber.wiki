@@ -67,8 +67,10 @@
 ##    🤠     Feito por Luiz Henrique   🤠   
 <br>
 
+### Diagrama referente a UC003 - Confirma Contratação
+<br>
 <div style="allign:center;">
-<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/transformacao/transformacaoCliente1.png?raw=true" alt="logo"/>
+<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/ModeloDominio/modeloDominioJobber.drawio.png?raw=true" alt="logo"/>
 </div>
 
 <br>
