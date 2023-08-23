@@ -18,5 +18,5 @@ Para ilustrar isso foi desenvolvido nosso diagrama de casos de uso, ilustrando a
 
 
 <div style="allign:center;">
-<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/diagramaCaso.png?raw=true" alt="logo"/>
+<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/diagramaC.png?raw=true" alt="logo"/>
 </div>
