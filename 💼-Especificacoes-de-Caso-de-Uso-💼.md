@@ -127,7 +127,7 @@
 | Pré-condição | Sistema deve ter serviços registrados na base. |
 | Pós-condição | Serviço deve ser agendado com sucesso, aguardando realização. |
 | Ponto de inclusão | Não Há |
-| Ponto de extensão | Não Há |
+| Ponto de extensão | UCO 01 |
 
 | ATOR |SISTEMA |
 | ------------- | ------------- |
@@ -138,7 +138,7 @@
 |8 - O ator realiza o pagamento, confirmando o processo de contratação||
 
 
-### UCO04 - REALIZAR RECLAMAÇÃO
+### UCO 04 - REALIZAR RECLAMAÇÃO
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | UCO04 |
@@ -148,7 +148,7 @@
 | Pré-condição | Sistema deve conter página de cadastro de chamados e contratante deve ter contratado um serviço. |
 | Pós-condição | Chamado deve ser registrado e atendido condizentemente. |
 | Ponto de inclusão | Não Há |
-| Ponto de extensão | Não Há |
+| Ponto de extensão | UCO 01, UCO 03 |
 
 | ATOR | SISTEMA |
 | -------------- | ----------- |
@@ -167,7 +167,7 @@
 | Pré-condição | Sistema deve demonstrar ao Jobber a oferta/proposta de trabalho |
 | Pós-condição | Serviço deve estar agendado, armazenado e marcando na agenda do Jobber |
 | Ponto de inclusão | Não Há |
-| Ponto de extensão | Não Há |
+| Ponto de extensão | UCO 02, UCO 03|
 
 | ATOR | SISTEMA |
 | -------------- | ----------- |
@@ -186,7 +186,7 @@
 | Pré-condição | Serviço deve estar em estado de "aguardando pagamento", com prestador tendo confirmado disponibilidade. |
 | Pós-condição | Serviço deve passar para "pago, aguardando realização" |
 | Ponto de inclusão | Não Há |
-| Ponto de extensão | Não Há |
+| Ponto de extensão | UCO 01, UCO 05|
 
 | ATOR | SISTEMA |
 | -------------- | ----------- |
@@ -204,7 +204,7 @@
 | Pré-condição | Agenda deve ter dias livres |
 | Pós-condição | Os dias livres escolhidos devem ser bloqueados |
 | Ponto de inclusão | Não Há |
-| Ponto de extensão | Não Há |
+| Ponto de extensão | UCO 02 |
 
 | ATOR | SISTEMA |
 | -------------- | ----------- |
@@ -222,7 +222,7 @@
 | Pré-condição | Jobber deve ter pré-cadastro na plataforma |
 | Pós-condição | O serviço e suas especificações dever ser armazenados no sistema. |
 | Ponto de inclusão | Não Há |
-| Ponto de extensão | Não Há |
+| Ponto de extensão | UCO 02 |
 
 | ATOR | SISTEMA |
 | -------------- | ----------- |
