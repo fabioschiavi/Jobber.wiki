@@ -12,7 +12,15 @@ Para ilustrar isso foi desenvolvido nosso diagrama de casos de uso, ilustrando a
 <br>
 
 ***
+# **Requisitos Funcionais:
+<div style="allign:center;">
+<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/requisitosF.png?raw=true" alt="logo"/>
+</div>
 
+# **Requisitos Não Funcionais:
+<div style="allign:center;">
+<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/requisitosNF.png?raw=true" alt="logo"/>
+</div>
 # **Diagrama de casos de uso desenvolvido pelo grupo:
 
 
