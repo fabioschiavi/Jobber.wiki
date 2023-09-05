@@ -27,14 +27,14 @@
 <br>
 
 ### SUBSTANTIVOS :
-* JOBBER
-* SERVIÇO
-* CLIENTE
-* AGENDA
-* LOCAL
-* DATA
-* AVALIAÇÃO
-* SUPORTE TÉCNICO
+* JOBBER(Classe)
+* SERVIÇO(Classe)
+* CLIENTE(Classe)
+* AGENDA(Classe)
+* LOCAL(Atributo)
+* DATA(Atributo)
+* AVALIAÇÃO(Atributo)
+* Chamado(Classe)
 
 <br>
 
