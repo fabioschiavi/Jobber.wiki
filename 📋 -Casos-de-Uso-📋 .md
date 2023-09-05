@@ -25,6 +25,10 @@ Para ilustrar isso foi desenvolvido nosso diagrama de casos de uso, ilustrando a
 <img src="https://github.com/fabioschiavi/Jobber/blob/main/images/requisitosNF.png?raw=true" alt="logo"/>
 </div>
 
+<div style="allign:center;">
+<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/requisitosNF2.png?raw=true" alt="logo"/>
+</div>
+
 #  Diagrama de casos de uso desenvolvido pelo grupo:
 
 
