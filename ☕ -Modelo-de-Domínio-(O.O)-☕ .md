@@ -84,6 +84,18 @@
 <img src="https://github.com/fabioschiavi/Jobber/blob/main/images/ModeloDominio/UCCO2modeloD.png?raw=true" alt="uc002"/>
 </div>
 
+
 <br>
+
+| CLASSE | JOBBER |
+| ------------- | ------------- |
+| Atributos | nomePrestador - String|
+|  | cpfPrestador - String|
+| Sumário | O cliente pode, através do sistema, realizar um cadastro para usufruir de suas funções. |
+| Complexidade | Baixa |
+| Pré-condição | Sistema deve conter página de cadastro com campos de identificação. |
+| Pós-condição | A conta deve ser capaz de realizar propostas de trabalho, chamados e pagamentos. |
+| Ponto de inclusão | Não Há |
+| Ponto de extensão | Não Há |
 
 <br>
