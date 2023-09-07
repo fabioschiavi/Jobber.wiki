@@ -101,3 +101,140 @@
 | Associação| Não Há |
 
 <br>
+
+<br>
+
+| CLASSE | Prestador |
+| ------------- | ------------- |
+| Descrição| Classe  que armazena informações do prestador de Serviços|
+| Atributos | + *Nome do Prestador*:   **nomePrestador**: Tipo String|
+|  | # *CPF do prestador*:   **cpfPrestador** - Integer|
+|  | + *Região*:  **regiao** - String |
+|  |  |
+| Métodos | **CadastraPrestador**: Responsável por criar uma nova instância de Prestador |
+|  | **ConsultaPrestador**: Responsável por consultar um prestador específico |
+|  | **AlteraDados**: Altera dados do prestador como sua região |
+|  |  |
+| Associação| Não Há |
+
+<br>
+
+<br>
+
+| CLASSE | Prestador |
+| ------------- | ------------- |
+| Descrição| Classe  que armazena informações do prestador de Serviços|
+| Atributos | + *Nome do Prestador*:   **nomePrestador**: Tipo String|
+|  | # *CPF do prestador*:   **cpfPrestador** - Integer|
+|  | + *Região*:  **regiao** - String |
+|  |  |
+| Métodos | **CadastraPrestador**: Responsável por criar uma nova instância de Prestador |
+|  | **ConsultaPrestador**: Responsável por consultar um prestador específico |
+|  | **AlteraDados**: Altera dados do prestador como sua região |
+|  |  |
+| Associação| Não Há |
+
+<br>
+
+<br>
+
+| CLASSE | Prestador |
+| ------------- | ------------- |
+| Descrição| Classe  que armazena informações do prestador de Serviços|
+| Atributos | + *Nome do Prestador*:   **nomePrestador**: Tipo String|
+|  | # *CPF do prestador*:   **cpfPrestador** - Integer|
+|  | + *Região*:  **regiao** - String |
+|  |  |
+| Métodos | **CadastraPrestador**: Responsável por criar uma nova instância de Prestador |
+|  | **ConsultaPrestador**: Responsável por consultar um prestador específico |
+|  | **AlteraDados**: Altera dados do prestador como sua região |
+|  |  |
+| Associação| Não Há |
+
+<br>
+
+<br>
+
+| CLASSE | Prestador |
+| ------------- | ------------- |
+| Descrição| Classe  que armazena informações do prestador de Serviços|
+| Atributos | + *Nome do Prestador*:   **nomePrestador**: Tipo String|
+|  | # *CPF do prestador*:   **cpfPrestador** - Integer|
+|  | + *Região*:  **regiao** - String |
+|  |  |
+| Métodos | **CadastraPrestador**: Responsável por criar uma nova instância de Prestador |
+|  | **ConsultaPrestador**: Responsável por consultar um prestador específico |
+|  | **AlteraDados**: Altera dados do prestador como sua região |
+|  |  |
+| Associação| Não Há |
+
+<br>
+
+<br>
+
+| CLASSE | Prestador |
+| ------------- | ------------- |
+| Descrição| Classe  que armazena informações do prestador de Serviços|
+| Atributos | + *Nome do Prestador*:   **nomePrestador**: Tipo String|
+|  | # *CPF do prestador*:   **cpfPrestador** - Integer|
+|  | + *Região*:  **regiao** - String |
+|  |  |
+| Métodos | **CadastraPrestador**: Responsável por criar uma nova instância de Prestador |
+|  | **ConsultaPrestador**: Responsável por consultar um prestador específico |
+|  | **AlteraDados**: Altera dados do prestador como sua região |
+|  |  |
+| Associação| Não Há |
+
+<br>
+
+<br>
+
+| CLASSE | Prestador |
+| ------------- | ------------- |
+| Descrição| Classe  que armazena informações do prestador de Serviços|
+| Atributos | + *Nome do Prestador*:   **nomePrestador**: Tipo String|
+|  | # *CPF do prestador*:   **cpfPrestador** - Integer|
+|  | + *Região*:  **regiao** - String |
+|  |  |
+| Métodos | **CadastraPrestador**: Responsável por criar uma nova instância de Prestador |
+|  | **ConsultaPrestador**: Responsável por consultar um prestador específico |
+|  | **AlteraDados**: Altera dados do prestador como sua região |
+|  |  |
+| Associação| Não Há |
+
+<br>
+
+<br>
+
+| CLASSE | Prestador |
+| ------------- | ------------- |
+| Descrição| Classe  que armazena informações do prestador de Serviços|
+| Atributos | + *Nome do Prestador*:   **nomePrestador**: Tipo String|
+|  | # *CPF do prestador*:   **cpfPrestador** - Integer|
+|  | + *Região*:  **regiao** - String |
+|  |  |
+| Métodos | **CadastraPrestador**: Responsável por criar uma nova instância de Prestador |
+|  | **ConsultaPrestador**: Responsável por consultar um prestador específico |
+|  | **AlteraDados**: Altera dados do prestador como sua região |
+|  |  |
+| Associação| Não Há |
+
+<br>
+
+<br>
+
+| CLASSE | Prestador |
+| ------------- | ------------- |
+| Descrição| Classe  que armazena informações do prestador de Serviços|
+| Atributos | + *Nome do Prestador*:   **nomePrestador**: Tipo String|
+|  | # *CPF do prestador*:   **cpfPrestador** - Integer|
+|  | + *Região*:  **regiao** - String |
+|  |  |
+| Métodos | **CadastraPrestador**: Responsável por criar uma nova instância de Prestador |
+|  | **ConsultaPrestador**: Responsável por consultar um prestador específico |
+|  | **AlteraDados**: Altera dados do prestador como sua região |
+|  |  |
+| Associação| Não Há |
+
+<br>
+
