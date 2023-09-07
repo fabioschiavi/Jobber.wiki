@@ -87,11 +87,11 @@
 
 <br>
 
-| CLASSE | JOBBER |
+| CLASSE | Prestador |
 | ------------- | ------------- |
-| Descrição| |
-| Atributos | nomePrestador - String|
-|  | cpfPrestador - String|
+| Descrição| Classe  que armazena informações do prestador de Serviços|
+| Atributos | *Nome do Prestador* nomePrestador: Tipo String|
+|  | *CPF do prestador* cpfPrestador - String|
 |  |  |
 | Métodos | Public CadastraPrestador |
 | Pré-condição | Sistema deve conter página de cadastro com campos de identificação. |
