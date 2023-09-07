@@ -91,8 +91,9 @@
 | ------------- | ------------- |
 | Descrição| Classe  que armazena informações do prestador de Serviços|
 | Atributos | + *Nome do Prestador*:   **nomePrestador**: Tipo String|
-|  | # *CPF do prestador*:   **cpfPrestador** - String|
-|  |  |
+|  | # *CPF do prestador*:   **cpfPrestador** - Integer|
+|  | + *Região*:  **regiao** String |
+| ------------- | ------------- |
 | Métodos | Public CadastraPrestador |
 | Pré-condição | Sistema deve conter página de cadastro com campos de identificação. |
 | Pós-condição | A conta deve ser capaz de realizar propostas de trabalho, chamados e pagamentos. |
