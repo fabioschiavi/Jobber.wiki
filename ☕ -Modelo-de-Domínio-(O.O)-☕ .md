@@ -223,7 +223,7 @@
 
 <br>
 
-| CLASSE | Prestador |
+| CLASSE | Chamado |
 | ------------- | ------------- |
 | Descrição| Classe  que armazena informações do prestador de Serviços|
 | Atributos | + *Nome do Prestador*:   **nomePrestador**: Tipo String|
