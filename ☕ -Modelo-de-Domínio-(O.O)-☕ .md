@@ -89,10 +89,11 @@
 
 | CLASSE | JOBBER |
 | ------------- | ------------- |
+| Descrição| |
 | Atributos | nomePrestador - String|
 |  | cpfPrestador - String|
-| Sumário | O cliente pode, através do sistema, realizar um cadastro para usufruir de suas funções. |
-| Complexidade | Baixa |
+|  |  |
+| Métodos | Public CadastraPrestador |
 | Pré-condição | Sistema deve conter página de cadastro com campos de identificação. |
 | Pós-condição | A conta deve ser capaz de realizar propostas de trabalho, chamados e pagamentos. |
 | Ponto de inclusão | Não Há |
