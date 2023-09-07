@@ -104,7 +104,7 @@
 
 <br>
 
-| CLASSE | Prestador |
+| CLASSE | Cliente |
 | ------------- | ------------- |
 | Descrição| Classe  que armazena informações do prestador de Serviços|
 | Atributos | + *Nome do Prestador*:   **nomePrestador**: Tipo String|
@@ -121,7 +121,7 @@
 
 <br>
 
-| CLASSE | Prestador |
+| CLASSE | Contrato |
 | ------------- | ------------- |
 | Descrição| Classe  que armazena informações do prestador de Serviços|
 | Atributos | + *Nome do Prestador*:   **nomePrestador**: Tipo String|
@@ -138,7 +138,7 @@
 
 <br>
 
-| CLASSE | Prestador |
+| CLASSE | Tecnico |
 | ------------- | ------------- |
 | Descrição| Classe  que armazena informações do prestador de Serviços|
 | Atributos | + *Nome do Prestador*:   **nomePrestador**: Tipo String|
@@ -155,7 +155,7 @@
 
 <br>
 
-| CLASSE | Prestador |
+| CLASSE | Agenda |
 | ------------- | ------------- |
 | Descrição| Classe  que armazena informações do prestador de Serviços|
 | Atributos | + *Nome do Prestador*:   **nomePrestador**: Tipo String|
@@ -172,7 +172,7 @@
 
 <br>
 
-| CLASSE | Prestador |
+| CLASSE | Servico |
 | ------------- | ------------- |
 | Descrição| Classe  que armazena informações do prestador de Serviços|
 | Atributos | + *Nome do Prestador*:   **nomePrestador**: Tipo String|
@@ -189,7 +189,7 @@
 
 <br>
 
-| CLASSE | Prestador |
+| CLASSE | Pagamento |
 | ------------- | ------------- |
 | Descrição| Classe  que armazena informações do prestador de Serviços|
 | Atributos | + *Nome do Prestador*:   **nomePrestador**: Tipo String|
