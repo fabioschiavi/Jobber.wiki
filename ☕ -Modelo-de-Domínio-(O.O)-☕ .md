@@ -85,14 +85,5 @@
 </div>
 
 <br>
-| | JOBBER|
-| ------------- | ------------- |
-| Atributos | Nome - String |
-| | CPF - String|
-| | Formacao - String|
-| Complexidade | Baixa |
-| Pré-condição | Sistema deve conter página de cadastro com campos de identificação. |
-| Pós-condição | A conta deve ser capaz de realizar propostas de trabalho, chamados e pagamentos. |
-| Ponto de inclusão | Não Há |
-| Ponto de extensão | Não Há |
+
 <br>
