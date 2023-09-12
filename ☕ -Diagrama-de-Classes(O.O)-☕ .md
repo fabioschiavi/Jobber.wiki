@@ -94,9 +94,9 @@
 |  | # *CPF do prestador*:   **cpfPrestador** - Integer|
 |  | + *Região*:  **regiao** - String |
 |  |  |
-| Métodos | **CadastraPrestador**: Responsável por criar uma nova instância de Prestador |
-|  | **ConsultaPrestador**: Responsável por consultar um prestador específico |
-|  | **AlteraDados**: Altera dados do prestador como sua região |
+| Métodos | + **CadastraPrestador**: Responsável por criar uma nova instância de Prestador |
+|  | + **ConsultaPrestador**: Responsável por consultar um prestador específico |
+|  | - **AlteraDados**: Altera dados do prestador como sua região |
 |  |  |
 | Associação| Não Há |
 
@@ -106,14 +106,14 @@
 
 | CLASSE | Cliente |
 | ------------- | ------------- |
-| Descrição| Classe  que armazena informações do prestador de Serviços|
-| Atributos | + *Nome do Prestador*:   **nomePrestador**: Tipo String|
-|  | # *CPF do prestador*:   **cpfPrestador** - Integer|
+| Descrição| Classe  que armazena informações do Cliente|
+| Atributos | + *Nome do Cliente*:   **nomeCliente**: Tipo String|
+|  | # *CPF do cliente*:   **cpfCliente** - Integer|
 |  | + *Região*:  **regiao** - String |
 |  |  |
-| Métodos | **CadastraPrestador**: Responsável por criar uma nova instância de Prestador |
-|  | **ConsultaPrestador**: Responsável por consultar um prestador específico |
-|  | **AlteraDados**: Altera dados do prestador como sua região |
+| Métodos |+ **CadastraCliente**: Responsável por criar uma nova instância de Cliente |
+|  | + **ConsultaCliente**: Responsável por consultar um prestador específico |
+|  | -**AlteraDados**: Altera dados do prestador como sua região |
 |  |  |
 | Associação| Não Há |
 
@@ -123,14 +123,12 @@
 
 | CLASSE | Contrato |
 | ------------- | ------------- |
-| Descrição| Classe  que armazena informações do prestador de Serviços|
-| Atributos | + *Nome do Prestador*:   **nomePrestador**: Tipo String|
-|  | # *CPF do prestador*:   **cpfPrestador** - Integer|
-|  | + *Região*:  **regiao** - String |
+| Descrição| Classe  que armazena informações do prestador dos Contratos|
+| Atributos | - *Contrato do Serviço*:   **contratoServico**: Tipo Servico|
+|  | + *Local do Contrato*:   **contratoServico** - String|
+|  | + *Data do Contrato*:  **contratoData** - DateTime |
 |  |  |
-| Métodos | **CadastraPrestador**: Responsável por criar uma nova instância de Prestador |
-|  | **ConsultaPrestador**: Responsável por consultar um prestador específico |
-|  | **AlteraDados**: Altera dados do prestador como sua região |
+| Métodos | + **ConsultaContrato**: Responsável por trazer todas as informações do contrato |
 |  |  |
 | Associação| Não Há |
 
@@ -141,13 +139,10 @@
 | CLASSE | Tecnico |
 | ------------- | ------------- |
 | Descrição| Classe  que armazena informações do prestador de Serviços|
-| Atributos | + *Nome do Prestador*:   **nomePrestador**: Tipo String|
-|  | # *CPF do prestador*:   **cpfPrestador** - Integer|
-|  | + *Região*:  **regiao** - String |
+| Atributos | - *Registro do Técnico*:   **registroTecnico**: Tipo Integer|
+|  | + *Nome do Técnico*:   **nomeTecnico** - String|
 |  |  |
-| Métodos | **CadastraPrestador**: Responsável por criar uma nova instância de Prestador |
-|  | **ConsultaPrestador**: Responsável por consultar um prestador específico |
-|  | **AlteraDados**: Altera dados do prestador como sua região |
+| Métodos | **Não Há** |
 |  |  |
 | Associação| Não Há |
 
@@ -157,14 +152,11 @@
 
 | CLASSE | Agenda |
 | ------------- | ------------- |
-| Descrição| Classe  que armazena informações do prestador de Serviços|
-| Atributos | + *Nome do Prestador*:   **nomePrestador**: Tipo String|
-|  | # *CPF do prestador*:   **cpfPrestador** - Integer|
-|  | + *Região*:  **regiao** - String |
+| Descrição| Classe  que armazena informações da Agenda do Prestador|
+| Atributos | - *Datas bloqueadas*:   **datasBloqueadas**: Tipo DateTime|
 |  |  |
-| Métodos | **CadastraPrestador**: Responsável por criar uma nova instância de Prestador |
-|  | **ConsultaPrestador**: Responsável por consultar um prestador específico |
-|  | **AlteraDados**: Altera dados do prestador como sua região |
+| Métodos | - **BloqueiaData**: Responsável por bloquear dias indisponíveis do Prestador |
+|  | + **ConsultaAgenda**: Responsável por consultar os dias da Agenda|
 |  |  |
 | Associação| Não Há |
 
@@ -174,14 +166,14 @@
 
 | CLASSE | Servico |
 | ------------- | ------------- |
-| Descrição| Classe  que armazena informações do prestador de Serviços|
-| Atributos | + *Nome do Prestador*:   **nomePrestador**: Tipo String|
-|  | # *CPF do prestador*:   **cpfPrestador** - Integer|
-|  | + *Região*:  **regiao** - String |
+| Descrição| Classe  que armazena informações dos Serviços|
+| Atributos | + *Valor do Serviço*:   **valor**: Tipo float|
+|  | + *Natureza do Serviço*:   **natureza* - String|
+|  | + *Descrição do serviço*:  **descricao** - String |
 |  |  |
-| Métodos | **CadastraPrestador**: Responsável por criar uma nova instância de Prestador |
-|  | **ConsultaPrestador**: Responsável por consultar um prestador específico |
-|  | **AlteraDados**: Altera dados do prestador como sua região |
+| Métodos | - **CadastraServico**: Responsável por criar uma nova instância de Servico |
+|  | + **ConsultaServico**: Responsável por consultar um servico específico |
+|  | + **Contratar**: ARealiza a contratação gerando um contrato |
 |  |  |
 | Associação| Não Há |
 
@@ -189,35 +181,16 @@
 
 <br>
 
-| CLASSE | Pagamento |
+| CLASSE | Pagamentos |
 | ------------- | ------------- |
 | Descrição| Classe  que armazena informações do prestador de Serviços|
-| Atributos | + *Nome do Prestador*:   **nomePrestador**: Tipo String|
-|  | # *CPF do prestador*:   **cpfPrestador** - Integer|
-|  | + *Região*:  **regiao** - String |
+| Atributos | + *Status do pagamento*:   **status**: Tipo String|
 |  |  |
-| Métodos | **CadastraPrestador**: Responsável por criar uma nova instância de Prestador |
-|  | **ConsultaPrestador**: Responsável por consultar um prestador específico |
-|  | **AlteraDados**: Altera dados do prestador como sua região |
+| Métodos | + **ConsultaStatusPagamento**: Responsável por consultar o status do pagamento (retorna o status) |
+|  | - **RealizaPagamento**: Responsável por realizar um pagamento do Serviço|
 |  |  |
 | Associação| Não Há |
 
-<br>
-
-<br>
-
-| CLASSE | Prestador |
-| ------------- | ------------- |
-| Descrição| Classe  que armazena informações do prestador de Serviços|
-| Atributos | + *Nome do Prestador*:   **nomePrestador**: Tipo String|
-|  | # *CPF do prestador*:   **cpfPrestador** - Integer|
-|  | + *Região*:  **regiao** - String |
-|  |  |
-| Métodos | **CadastraPrestador**: Responsável por criar uma nova instância de Prestador |
-|  | **ConsultaPrestador**: Responsável por consultar um prestador específico |
-|  | **AlteraDados**: Altera dados do prestador como sua região |
-|  |  |
-| Associação| Não Há |
 
 <br>
 
