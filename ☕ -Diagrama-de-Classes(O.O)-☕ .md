@@ -125,7 +125,7 @@
 | ------------- | ------------- |
 | Descrição| Classe  que armazena informações do prestador dos Contratos|
 | Atributos | - *Contrato do Serviço*:   **contratoServico**: Tipo Servico|
-|  | + *Local do Contrato*:   **contratoServico** - String|
+|  | + *Local do Contrato*:   **contratoLocal** - String|
 |  | + *Data do Contrato*:  **contratoData** - DateTime |
 |  |  |
 | Métodos | + **ConsultaContrato**: Responsável por trazer todas as informações do contrato |
