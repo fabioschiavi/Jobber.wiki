@@ -91,7 +91,7 @@
 | ------------- | ------------- |
 | Descrição| Classe  que armazena informações do prestador de Serviços|
 | Atributos | + *Nome do Prestador*:   **nomePrestador**: Tipo String|
-|  | # *CPF do prestador*:   **cpfPrestador** - Integer|
+|  | - *CPF do prestador*:   **cpfPrestador** - Integer|
 |  | + *Região*:  **regiao** - String |
 |  |  |
 | Métodos | + **CadastraPrestador**: Responsável por criar uma nova instância de Prestador |
@@ -108,7 +108,7 @@
 | ------------- | ------------- |
 | Descrição| Classe  que armazena informações do Cliente|
 | Atributos | + *Nome do Cliente*:   **nomeCliente**: Tipo String|
-|  | # *CPF do cliente*:   **cpfCliente** - Integer|
+|  | - *CPF do cliente*:   **cpfCliente** - Integer|
 |  | + *Região*:  **regiao** - String |
 |  |  |
 | Métodos |+ **CadastraCliente**: Responsável por criar uma nova instância de Cliente |
@@ -173,7 +173,7 @@
 |  |  |
 | Métodos | - **CadastraServico**: Responsável por criar uma nova instância de Servico |
 |  | + **ConsultaServico**: Responsável por consultar um servico específico |
-|  | + **Contratar**: ARealiza a contratação gerando um contrato |
+|  | + **Contratar**: Realiza a contratação gerando um contrato |
 |  |  |
 | Associação| Não Há |
 
