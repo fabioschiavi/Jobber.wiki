@@ -198,14 +198,15 @@
 
 | CLASSE | Chamado |
 | ------------- | ------------- |
-| Descrição| Classe  que armazena informações do prestador de Serviços|
-| Atributos | + *Nome do Prestador*:   **nomePrestador**: Tipo String|
-|  | # *CPF do prestador*:   **cpfPrestador** - Integer|
-|  | + *Região*:  **regiao** - String |
+| Descrição| Classe  que armazena informações dos Chamados internos|
+| Atributos | + *Assunto do chamado*:   **assunto**: Tipo String|
+|  | + *Status do chamado*:   **status** - String|
+|  | + *Resolução do chamado*:  **resolucao** - String |
 |  |  |
-| Métodos | **CadastraPrestador**: Responsável por criar uma nova instância de Prestador |
-|  | **ConsultaPrestador**: Responsável por consultar um prestador específico |
-|  | **AlteraDados**: Altera dados do prestador como sua região |
+| Métodos |+ **AbreChamado**: Responsável por mudar o Status do chamado para aberto, possibilitando interação do técnico |
+|  | + **ConsultaChamado**: Responsável por consultar informações do chamado (retorna o id do chamado)|
+|  | - **FechaChamado**: Responsável por mudar o Status do chamado para fechado |
+|  | + **AnalisaChamado**: Responsável por enviar uma resposta sobre o chamado |
 |  |  |
 | Associação| Não Há |
 
