@@ -29,6 +29,12 @@
 
 <br>
 
+<div style="allign:center;">
+<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/Objetos_Jobber.drawio.png?raw=true" alt="uc002"/>
+</div>
+
+<br>
+
 | CLASSE | Prestador |
 | ------------- | ------------- |
 | Descrição| Classe  que armazena informações do prestador de Serviços|
