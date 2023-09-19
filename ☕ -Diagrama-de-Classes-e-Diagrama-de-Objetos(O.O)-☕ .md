@@ -154,6 +154,11 @@
 
 <br>
 
+## 📷 Imagem do Diagrama de Objetos! 📷  
+<br>
+
+No caso, contamos a história de uso de um contratante que não efetuou o pagamento do serviço, e com isso a prestadora abriu um chamado e o status do pagamento se mantém em "Aguardando".
+
 <div style="allign:center;">
 <img src="https://github.com/fabioschiavi/Jobber/blob/main/images/Objetos_Jobber.drawio.png?raw=true" alt="uc002"/>
 </div>
