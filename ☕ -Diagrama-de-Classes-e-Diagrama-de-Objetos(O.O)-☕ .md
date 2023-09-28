@@ -32,7 +32,7 @@
 | CLASSE | Prestador |
 | ------------- | ------------- |
 | Descrição| Classe  que armazena informações do prestador de Serviços|
-| Atributos | + *Nome do Prestador*:   **nomePrestador**: Tipo String|
+| Atributos | - *Nome do Prestador*:   **nomePrestador**: Tipo String|
 |  | - *CPF do prestador*:   **cpfPrestador** - Integer|
 |  | - *Região*:  **regiao** - String |
 |  |  |
@@ -49,7 +49,7 @@
 | CLASSE | Cliente |
 | ------------- | ------------- |
 | Descrição| Classe  que armazena informações do Cliente|
-| Atributos | + *Nome do Cliente*:   **nomeCliente**: Tipo String|
+| Atributos | - *Nome do Cliente*:   **nomeCliente**: Tipo String|
 |  | - *CPF do cliente*:   **cpfCliente** - Integer|
 |  | - *Região*:  **regiao** - String |
 |  |  |
@@ -109,11 +109,11 @@
 | CLASSE | Servico |
 | ------------- | ------------- |
 | Descrição| Classe  que armazena informações dos Serviços|
-| Atributos | + *Valor do Serviço*:   **valor**: Tipo float|
+| Atributos | - *Valor do Serviço*:   **valor**: Tipo float|
 |  | - *Natureza do Serviço*:   **natureza* - String|
 |  | - *Descrição do serviço*:  **descricao** - String |
 |  |  |
-| Métodos | - **CadastraServico**: Responsável por criar uma nova instância de Servico |
+| Métodos | + **CadastraServico**: Responsável por criar uma nova instância de Servico |
 |  | + **ConsultaServico**: Responsável por consultar um servico específico |
 |  | + **Contratar**: Realiza a contratação gerando um contrato |
 |  |  |
@@ -141,7 +141,7 @@
 | CLASSE | Chamado |
 | ------------- | ------------- |
 | Descrição| Classe  que armazena informações dos Chamados internos|
-| Atributos | + *Assunto do chamado*:   **assunto**: Tipo String|
+| Atributos | - *Assunto do chamado*:   **assunto**: Tipo String|
 |  | - *Status do chamado*:   **status** - String|
 |  | - *Resolução do chamado*:  **resolucao** - String |
 |  |  |
