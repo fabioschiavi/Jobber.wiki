@@ -34,11 +34,11 @@
 | Descrição| Classe  que armazena informações do prestador de Serviços|
 | Atributos | + *Nome do Prestador*:   **nomePrestador**: Tipo String|
 |  | - *CPF do prestador*:   **cpfPrestador** - Integer|
-|  | + *Região*:  **regiao** - String |
+|  | - *Região*:  **regiao** - String |
 |  |  |
 | Métodos | + **CadastraPrestador**: Responsável por criar uma nova instância de Prestador |
 |  | + **ConsultaPrestador**: Responsável por consultar um prestador específico |
-|  | - **AlteraDados**: Altera dados do prestador como sua região |
+|  | + **AlteraDados**: Altera dados do prestador como sua região |
 |  |  |
 | Associação| Não Há |
 
@@ -51,11 +51,11 @@
 | Descrição| Classe  que armazena informações do Cliente|
 | Atributos | + *Nome do Cliente*:   **nomeCliente**: Tipo String|
 |  | - *CPF do cliente*:   **cpfCliente** - Integer|
-|  | + *Região*:  **regiao** - String |
+|  | - *Região*:  **regiao** - String |
 |  |  |
 | Métodos |+ **CadastraCliente**: Responsável por criar uma nova instância de Cliente |
 |  | + **ConsultaCliente**: Responsável por consultar um prestador específico |
-|  | -**AlteraDados**: Altera dados do prestador como sua região |
+|  | +**AlteraDados**: Altera dados do prestador como sua região |
 |  |  |
 | Associação| Não Há |
 
@@ -67,8 +67,8 @@
 | ------------- | ------------- |
 | Descrição| Classe  que armazena informações do prestador dos Contratos|
 | Atributos | - *Contrato do Serviço*:   **contratoServico**: Tipo Servico|
-|  | + *Local do Contrato*:   **contratoLocal** - String|
-|  | + *Data do Contrato*:  **contratoData** - DateTime |
+|  | - *Local do Contrato*:   **contratoLocal** - String|
+|  | - *Data do Contrato*:  **contratoData** - DateTime |
 |  |  |
 | Métodos | + **ConsultaContrato**: Responsável por trazer todas as informações do contrato |
 |  |  |
@@ -82,7 +82,7 @@
 | ------------- | ------------- |
 | Descrição| Classe  que armazena informações do prestador de Serviços|
 | Atributos | - *Registro do Técnico*:   **registroTecnico**: Tipo Integer|
-|  | + *Nome do Técnico*:   **nomeTecnico** - String|
+|  | - *Nome do Técnico*:   **nomeTecnico** - String|
 |  |  |
 | Métodos | **Não Há** |
 |  |  |
@@ -97,7 +97,7 @@
 | Descrição| Classe  que armazena informações da Agenda do Prestador|
 | Atributos | - *Datas bloqueadas*:   **datasBloqueadas**: Tipo DateTime|
 |  |  |
-| Métodos | - **BloqueiaData**: Responsável por bloquear dias indisponíveis do Prestador |
+| Métodos | + **BloqueiaData**: Responsável por bloquear dias indisponíveis do Prestador |
 |  | + **ConsultaAgenda**: Responsável por consultar os dias da Agenda|
 |  |  |
 | Associação| Não Há |
@@ -110,8 +110,8 @@
 | ------------- | ------------- |
 | Descrição| Classe  que armazena informações dos Serviços|
 | Atributos | + *Valor do Serviço*:   **valor**: Tipo float|
-|  | + *Natureza do Serviço*:   **natureza* - String|
-|  | + *Descrição do serviço*:  **descricao** - String |
+|  | - *Natureza do Serviço*:   **natureza* - String|
+|  | - *Descrição do serviço*:  **descricao** - String |
 |  |  |
 | Métodos | - **CadastraServico**: Responsável por criar uma nova instância de Servico |
 |  | + **ConsultaServico**: Responsável por consultar um servico específico |
@@ -126,10 +126,10 @@
 | CLASSE | Pagamentos |
 | ------------- | ------------- |
 | Descrição| Classe  que armazena informações do prestador de Serviços|
-| Atributos | + *Status do pagamento*:   **status**: Tipo String|
+| Atributos | - *Status do pagamento*:   **status**: Tipo String|
 |  |  |
 | Métodos | + **ConsultaStatusPagamento**: Responsável por consultar o status do pagamento (retorna o status) |
-|  | - **RealizaPagamento**: Responsável por realizar um pagamento do Serviço|
+|  | + **RealizaPagamento**: Responsável por realizar um pagamento do Serviço|
 |  |  |
 | Associação| Não Há |
 
@@ -142,12 +142,12 @@
 | ------------- | ------------- |
 | Descrição| Classe  que armazena informações dos Chamados internos|
 | Atributos | + *Assunto do chamado*:   **assunto**: Tipo String|
-|  | + *Status do chamado*:   **status** - String|
-|  | + *Resolução do chamado*:  **resolucao** - String |
+|  | - *Status do chamado*:   **status** - String|
+|  | - *Resolução do chamado*:  **resolucao** - String |
 |  |  |
 | Métodos |+ **AbreChamado**: Responsável por mudar o Status do chamado para aberto, possibilitando interação do técnico |
 |  | + **ConsultaChamado**: Responsável por consultar informações do chamado (retorna o id do chamado)|
-|  | - **FechaChamado**: Responsável por mudar o Status do chamado para fechado |
+|  | + **FechaChamado**: Responsável por mudar o Status do chamado para fechado |
 |  | + **AnalisaChamado**: Responsável por enviar uma resposta sobre o chamado |
 |  |  |
 | Associação| Não Há |
