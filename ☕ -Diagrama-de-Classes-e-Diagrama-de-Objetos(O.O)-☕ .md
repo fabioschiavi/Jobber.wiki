@@ -24,7 +24,7 @@
 <br>
 
 <div style="allign:center;">
-<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/ModeloDominio/Classes_Jobber.jpg?raw=true" alt="uc002"/>
+<img src="https://github.com/fabioschiavi/Jobber/blob/ae67316c586d795b71295523013aa65a6f500298/images/Classes_Jobber.png?raw=true" alt="uc002"/>
 </div>
 
 <br>
