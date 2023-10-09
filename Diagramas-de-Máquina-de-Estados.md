@@ -1,1 +1,1 @@
-# Nossos Diagramas de Máquina de Estados
+# DIAGRAMA DE SEQUÊNCIA DO CASO DE USO UCO-04 – Realizar Reclamação
