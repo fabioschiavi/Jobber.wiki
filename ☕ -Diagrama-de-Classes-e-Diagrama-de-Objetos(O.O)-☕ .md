@@ -40,7 +40,7 @@
 |  | + **ConsultaPrestador**: Responsável por consultar um prestador específico |
 |  | + **AlteraDados**: Altera dados do prestador como sua região |
 |  |  |
-| Associação| Não Há |
+| Associação| Agenda e Serviço |
 
 <br>
 
@@ -57,7 +57,7 @@
 |  | + **ConsultaCliente**: Responsável por consultar um prestador específico |
 |  | +**AlteraDados**: Altera dados do prestador como sua região |
 |  |  |
-| Associação| Não Há |
+| Associação| Contrato |
 
 <br>
 
@@ -72,7 +72,7 @@
 |  |  |
 | Métodos | + **ConsultaContrato**: Responsável por trazer todas as informações do contrato |
 |  |  |
-| Associação| Não Há |
+| Associação| Pagamentos, Serviço, Chamado e Cliente |
 
 <br>
 
@@ -86,7 +86,7 @@
 |  |  |
 | Métodos | **Não Há** |
 |  |  |
-| Associação| Não Há |
+| Associação| Chamado |
 
 <br>
 
@@ -100,7 +100,7 @@
 | Métodos | + **BloqueiaData**: Responsável por bloquear dias indisponíveis do Prestador |
 |  | + **ConsultaAgenda**: Responsável por consultar os dias da Agenda|
 |  |  |
-| Associação| Não Há |
+| Associação| Prestador |
 
 <br>
 
@@ -117,7 +117,7 @@
 |  | + **ConsultaServico**: Responsável por consultar um servico específico |
 |  | + **Contratar**: Realiza a contratação gerando um contrato |
 |  |  |
-| Associação| Não Há |
+| Associação| Prestador e Contrato |
 
 <br>
 
@@ -131,7 +131,7 @@
 | Métodos | + **ConsultaStatusPagamento**: Responsável por consultar o status do pagamento (retorna o status) |
 |  | + **RealizaPagamento**: Responsável por realizar um pagamento do Serviço|
 |  |  |
-| Associação| Não Há |
+| Associação| Contrato |
 
 
 <br>
@@ -150,7 +150,7 @@
 |  | + **FechaChamado**: Responsável por mudar o Status do chamado para fechado |
 |  | + **AnalisaChamado**: Responsável por enviar uma resposta sobre o chamado |
 |  |  |
-| Associação| Não Há |
+| Associação| Contrato e Tecnico |
 
 <br>
 
