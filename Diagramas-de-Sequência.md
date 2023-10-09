@@ -1,1 +1,1 @@
-# Diagramas de Sequência
+# Confira nossos diagramas de sequência
