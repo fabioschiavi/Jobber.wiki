@@ -13,7 +13,7 @@
 <img src="https://github.com/fabioschiavi/Jobber/blob/a8c66b920e01169e16e969d285bcb6efc4fbf63b/images/Maquina%20de%20estados/Maquina_Contratar_Servico.png" alt="maquinaEstados"/>
 </div>
 
-# Diagrama de Máquina de Estados UCO-04 – Realizar Reclamação
+# Diagrama de Máquina de Estados – Chamado
 <div style="allign:center; height:20%">
 <img src="https://github.com/fabioschiavi/Jobber/blob/main/images/uc4png.png?raw=true" alt="maquinaEstados"/>
 </div>
@@ -23,7 +23,7 @@
 <img src="https://github.com/fabioschiavi/Jobber/blob/main/images/uc005d.png?raw=true" alt="maquinaEstados"/>
 </div>
 
-# Diagrama de Máquina de Estados  UCO-06 – Realizar Pagamento
+# Diagrama de Máquina de Estados - Pagamento
 <div style="allign:center; height:20%">
 <img src="https://github.com/fabioschiavi/Jobber/blob/main/images/uc006d.png?raw=true" alt="maquinaEstados"/>
 </div>
