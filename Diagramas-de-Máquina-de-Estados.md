@@ -18,10 +18,6 @@
 <img src="https://github.com/fabioschiavi/Jobber/blob/main/images/uc4png.png?raw=true" alt="maquinaEstados"/>
 </div>
 
-# Diagrama de Máquina de Estados UCO-05 – Confirmar Contratação
-<div style="allign:center; height:20%">
-<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/uc005d.png?raw=true" alt="maquinaEstados"/>
-</div>
 
 # Diagrama de Máquina de Estados - Pagamento
 <div style="allign:center; height:20%">
