@@ -1,6 +1,6 @@
 
 
-# Feito por Luiz Henrique
+# Feito por Luiz Henrique Silveira
 
 # Diagrama de Máquina de Estados - Cliente
 <div style="allign:center; height:20%">
