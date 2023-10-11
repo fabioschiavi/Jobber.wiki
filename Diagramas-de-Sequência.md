@@ -9,4 +9,4 @@
 
 
 ## DIAGRAMA DE SEQUÊNCIA DO CASO DE USO UCO-06 – Realizar Pagamento
-<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/uc006.png?raw=true" alt="Diagrama"/>
+<img src="https://github.com/fabioschiavi/Jobber/blob/main/images/uc006aaa.png?raw=true" alt="Diagrama"/>
