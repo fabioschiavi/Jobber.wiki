@@ -3,7 +3,7 @@
 </div> <br>
 
 
-### UC 01 - Cadastrar ContaCliente
+### UCO 01 - Cadastrar ContaCliente
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | UCO 01 |
